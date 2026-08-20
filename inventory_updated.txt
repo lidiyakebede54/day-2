@@ -1,0 +1,4 @@
+laptop,10
+mouse,25
+keyboard,15
+monitor,8
