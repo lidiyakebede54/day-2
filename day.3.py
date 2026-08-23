@@ -16,7 +16,7 @@ product = input("which product do you want to update?").lower()
 if product not in inventory:
     print("error:product does not exist.")
 else:
-    try:
+    try:c
         new_quantity = int(input("Enter the new quantity: "))
         inventory[product] = new_quantity
         print(inventory)
