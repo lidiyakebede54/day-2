@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 laptop,10
 mouse,25
 keyboard,15
+=======
+laptop,10
+mouse,25
+keyboard,15
+>>>>>>> b774073e3301ccee0dd3ba8d720ebaf81791f5db
 monitor,8
